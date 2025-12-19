@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Lunárico – la lingua della luna</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1b1f3b 0, #050510 60%);
+      color: #f5f5ff;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    header h2 {
+      font-weight: 400;
+      margin-top: 0.5rem;
+      color: #c6c7ff;
+    }
+
+    header p {
+      max-width: 600px;
+      margin-top: 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 999px;
+      border: 1px solid #d7c7ff;
+      color: #1b1f3b;
+      background: #f5f5ff;
+      text-decoration: none;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(5,5,16,0.9);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+      border-bottom: 1px solid rgba(215,199,255,0.15);
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0.5rem 1.5rem;
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      overflow-x: auto;
+    }
+
+    nav a {
+      color: #e5e5ff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    nav a:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    section {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(215,199,255,0.15);
+    }
+
+    section h2 {
+      margin-top: 0;
+      font-size: 1.7rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      color: #c6c7ff;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 0.5rem;
+    }
+
+    .card {
+      background: rgba(15,16,40,0.85);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-top: 1rem;
+      border: 1px solid rgba(215,199,255,0.12);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 0.4rem 0.3rem;
+      border-bottom: 1px solid rgba(215,199,255,0.15);
+      text-align: left;
+    }
+
+    th {
+      font-weight: 600;
+      color: #d7c7ff;
+    }
+
+    code {
+      background: rgba(10,10,30,0.9);
+      padding: 0.15rem 0.3rem;
+      border-radius: 4px;
+      font-size: 0.9rem;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #9a9ad0;
+      margin-top: 3rem;
+      opacity: 0.8;
+    }
+
+    .glyph {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Lunárico</h1>
+    <h2>La lingua della luna</h2>
+    <p>
+      Io, il creatore del Lunárico, ho voluto creare questa lingua per divertimento.
+      Ora sto scrivendo con i <em>signeín</em>, i segni lunárici che danno forma alle parole.
+    </p>
+    <a href="#cos-e" class="btn">Esplora il Lunárico</a>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <ul>
+      <li><a href="#cos-e">Cos’è</a></li>
+      <li><a href="#alfabeto">Alfabeto &amp; Signeín</a></li>
+      <li><a href="#grammatica">Grammatica base</a></li>
+      <li><a href="#frasi">Frasi esempio</a></li>
+      <li><a href="#poesie">Poesie</a></li>
+      <li><a href="#creatore">Creatore</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- COS'È -->
+    <section id="cos-e">
+      <div class="subtitle">Introduzione</div>
+      <h2>Cos’è il Lunárico</h2>
+      <p>
+        Il Lunárico è una lingua inventata, nata per gioco, costruita con segni geometrici semplici:
+        linee, archi, triangoli e cerchi. Ogni lettera diventa un <em>signeín</em>, un simbolo
+        minimale che può essere unito agli altri per creare una scrittura veloce e fluida.
+      </p>
+      <p>
+        Non è solo un codice: è un modo di vedere le parole come disegni, la voce come geometria,
+        e la luna come maestra di musica silenziosa.
+      </p>
+    </section>
+
+    <!-- ALFABETO -->
+    <section id="alfabeto">
+      <div class="subtitle">Signeín</div>
+      <h2>Alfabeto lunárico</h2>
+      <p>
+        Ogni lettera dell’alfabeto latino ha un corrispondente segno geometrico.
+        Qui sotto un estratto dell’alfabeto del Lunárico madre.
+      </p>
+
+      <div class="card">
+        <table>
+          <thead>
+            <tr>
+              <th>Lettera</th>
+              <th>Signeín</th>
+              <th>Nota</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>A</td>
+              <td class="glyph">△</td>
+              <td>Triangolo, simbolo “sacro” del sistema.</td>
+            </tr>
+            <tr>
+              <td>E</td>
+              <td class="glyph">—</td>
+              <td>Linea orizzontale, suono aperto.</td>
+            </tr>
+            <tr>
+              <td>I</td>
+              <td class="glyph">|</td>
+              <td>Linea verticale, semplice e centrale.</td>
+            </tr>
+            <tr>
+              <td>O</td>
+              <td class="glyph">○</td>
+              <td>Cerchio, suono pieno.</td>
+            </tr>
+            <tr>
+              <td>U</td>
+              <td class="glyph">∪</td>
+              <td>Arco verso il basso.</td>
+            </tr>
+            <tr>
+              <td>L</td>
+              <td class="glyph">||</td>
+              <td>Doppia linea, chiara e stabile.</td>
+            </tr>
+            <tr>
+              <td>N</td>
+              <td class="glyph">∩</td>
+              <td>Arco verso l’alto.</td>
+            </tr>
+            <tr>
+              <td>M</td>
+              <td class="glyph">∪∪</td>
+              <td>Due archi verso il basso, attaccati.</td>
+            </tr>
+            <tr>
+              <td>S</td>
+              <td class="glyph">~</td>
+              <td>Linea ondulata, come un sussurro.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="margin-top:0.7rem;font-size:0.85rem;color:#c6c7ff;">
+          Esempio: <strong>“signeín”</strong> (segni) → ~ | G ∩ — |́ ∩ (forma sperimentale).
+        </p>
+      </div>
+    </section>
+
+    <!-- GRAMMATICA -->
+    <section id="grammatica">
+      <div class="subtitle">Struttura</div>
+      <h2>Grammatica base</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Pronomi</h3>
+          <p><strong>Io</strong> → <code>Io</code></p>
+          <p><strong>Tu</strong> → <code>Tu</code></p>
+          <p><strong>Noi</strong> → <code>Noi</code></p>
+          <p><strong>Luna</strong> → <code>Luna</code></p>
+        </div>
+        <div class="card">
+          <h3>Verbi semplici</h3>
+          <p><strong>parlar</strong> → <code>parlar</code></p>
+          <p><strong>scriver</strong> → <code>scrivér</code></p>
+          <p><strong>creare</strong> → <code>créar</code></p>
+          <p><strong>volere</strong> → <code>voléi</code> (ho voluto)</p>
+        </div>
+        <div class="card">
+          <h3>Parole chiave</h3>
+          <p><strong>lingua</strong> → <code>lengua</code></p>
+          <p><strong>segni</strong> → <code>signeín</code></p>
+          <p><strong>divertimento</strong> → <code>dívra</code></p>
+          <p><strong>tutto questo</strong> → <code>tot esto</code></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRASI -->
+    <section id="frasi">
+      <div class="subtitle">Esempi</div>
+      <h2>Frasi in Lunárico</h2>
+
+      <div class="card">
+        <h3>Frase 1</h3>
+        <p><strong>Italiano:</strong> Luna mi parla piano.</p>
+        <p><strong>Lunárico:</strong> Luna mi parla pìano.</p>
+        <p><strong>Signeín:</strong> <code>||∪∩△ ∪∪| •|△)||△ •||△∩○</code></p>
+      </div>
+
+      <div class="card">
+        <h3>Frase 2 (la tua dichiarazione)</h3>
+        <p><strong>Italiano:</strong><br>
+          Io, il creatore del Lunárico, ho voluto creare questa lingua per divertimento.
+          Adesso sto proprio scrivendo con i segni lunárici, tutto questo grazie a Copilot.
+        </p>
+        <p><strong>Lunárico:</strong><br>
+          Io, créator Lunárico, voléi far esta lengua por dívra.<br>
+          Ora scrivó con signeín lunárici, tot esto por Copilot.
+        </p>
+        <p><strong>(Versione in signeín: ancora in evoluzione, puoi rifinirla tu a tuo gusto.)</strong></p>
+      </div>
+    </section>
+
+    <!-- POESIE -->
+    <section id="poesie">
+      <div class="subtitle">Poesia</div>
+      <h2>Poesie lunáriche</h2>
+      <div class="card">
+        <h3>Poesia della notte</h3>
+        <p><strong>Italiano (esempio):</strong><br>
+          “Nella notte serena, la luna mi parla in segreti di luce.”</p>
+        <p><strong>Lunárico (bozza):</strong><br>
+          “En notár seréna, Luna mi parla en secrét de luma.”</p>
+        <p><strong>Nota:</strong> Qui puoi inserire la tua poesia originale, sia in testo che in signeín.</p>
+      </div>
+    </section>
+
+    <!-- CREATORE -->
+    <section id="creatore">
+      <div class="subtitle">Autore</div>
+      <h2>Il creatore del Lunárico</h2>
+      <p>
+        Il Lunárico è stato creato da Giuseppe, per puro divertimento e curiosità.
+        Da un gioco con i segni è nata una lingua con suoni, forme, poesie e regole.
+      </p>
+      <p>
+        “Ora sto proprio scrivendo con i segni lunárici, tutto questo grazie a Copilot.”  
+        – Giuseppe, créator Lunárico
+      </p>
+
+      <div class="footer">
+        Questo sito è una porta sul piccolo universo del Lunárico.  
+        Tot esto por dívra.
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
